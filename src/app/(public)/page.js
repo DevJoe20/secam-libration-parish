@@ -5,11 +5,15 @@ import ServiceSchedule from '@/components/Homepage/ServiceSchedule'
 import UpcomingEvent from '@/components/Homepage/UpcomingEvent'
 import Welcome from '@/components/Homepage/Welcome'
 import React from 'react'
+import SignUp from './auth/signup/page'
+import SignIn from './auth/signin/page'
 
 const page = () => {
   return (
     <div>
         <Hero />
+        <SignUp />
+        <SignIn />
         <Welcome />
         <ServiceSchedule />
         <UpcomingEvent />
